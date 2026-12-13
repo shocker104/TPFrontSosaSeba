@@ -1,0 +1,111 @@
+* {
+  margin: auto;
+}
+
+body {
+  background-color: rgb(230, 135, 0);
+  margin: auto;
+}
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(230 19 0);
+  height: 300px;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+}
+main {
+  background-color: rgb(211 230 0);
+}
+footer {
+  display: flex;
+  justify-content: space-evenly;
+  background-color: rgb(230 19 0);
+  margin: auto;
+}
+
+main article * {
+  text-align: center;
+}
+
+header div {
+  padding: 5px;
+}
+
+nav div {
+  height: 100%;
+  width: 100%;
+  text-align: center;
+  background-color: rgb(230, 135, 0);
+  margin: 0;
+  padding: 5px;
+}
+
+nav div:hover {
+  background-color: rgb(211 230 0);
+}
+
+div #midShow {
+  margin: 10px;
+  padding: 5px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+#page {
+  max-width: 1080px;
+  margin: auto;
+  padding: 0px 20px;
+}
+#midShow {
+  display: flex;
+  justify-content: space-evenly;
+  flex-flow: column;
+}
+#articulos {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+#logoCabecera {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+#headNombre {
+  width: 100%;
+  height: 75%;
+}
+#headNav {
+  width: 100%;
+  height: 25%;
+}
+
+#articulos div {
+  width: 400px;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+}
+
+#articulos div h1 {
+  text-align: center;
+}
+
+.lateralDerecho {
+  margin: auto;
+  width: 25%;
+  height: 100%;
+  object-fit: contain;
+}
+.lateralIzquierdo {
+  margin: auto;
+  width: 75%;
+  height: 100%;
+}
