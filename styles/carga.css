@@ -1,0 +1,30 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+}
+input,
+textarea,
+select {
+  width: 100%;
+  display: block;
+  margin-bottom: 1rem;
+  box-sizing: border-box;
+  font: inherit;
+  border: 1px solid rgb(184, 184, 184);
+  padding: 0.25rem;
+  color: rgb(61, 58, 57);
+}
+label {
+  margin-bottom: 0.5rem;
+  display: block;
+}
+.form-control-inline {
+  display: flex;
+  margin-bottom: 0.5rem;
+}
+.form-control-inline input {
+  width: auto;
+  margin-bottom: 0.5rem;
+}
+.formulario {
+  padding: 10px;
+}

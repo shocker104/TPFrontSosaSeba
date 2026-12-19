@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="styles/carga.css">
     <title>Catalogo</title>
   </head>
   <body>
@@ -42,21 +43,66 @@
         </div>
         <div class="formulario">
           <form action="">
-            
-          </form>
+          <h2>Carga de articulo</h2>
+          <hr />
+          <label for="articulo">Ingresar articulo:</label>
+          <input type="text" id="articulo" placeholder="Ej: Pepito" required />
+          <label for="cantidad">Ingresar cantidad</label>
+          <input
+          type="number"
+          id="age"
+          min="0"
+          max="9999"
+          step="1"
+          placeholder="ej. 100"
+          />
+
+          <label for="fechaDeIngreso">Ingresar fecha de ingreso</label>
+          <input type="date" id="fechaDeIngreso" />
+
+          <hr />
+
+          <h3>Tipo de pago:</h3>
+          <div class="form-control-inline">
+            <input type="radio" name="pago" id="contado" value="contado" />
+            <label for="contado">Pagado en efectivo</label>
+          </div>
+          <div class="form-control-inline">
+            <input
+              type="radio"
+              name="pago"
+              id="transferencia"
+              value="trasnferencia"
+            />
+            <label for="trasnferencia">Pagado con transferencia</label>
+          </div>
+         <div class="form-control-inline">
+            <input
+              type="radio"
+              name="pago"
+              id="credito"
+              value="credito"
+            />
+            <label for="normal">Pagado con credito</label>
+          </div>
+
+        <button>Guardar</button>
+        <button type="reset">Limpiar</button>
+      </form>
 
         </div>
       </main>
       <footer>
         <div>
-          <p>Logo</p>
+          <a href="" id="linkLogoInf">Logo</a>
         </div>
         <div>
-          <p>Redes</p>
+          <a href="" id="linkRedes">Redes</a>
         </div>
         <div>
-          <p>Contacto</p>
+          <a href="" id="linkContacto">Contacto</a>
         </div>
+        <script src="cambio.js"></script>
       </footer>
     </div>
   </body>
